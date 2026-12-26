@@ -1,0 +1,10 @@
+.git
+.gitignore
+.env
+database/*.sqlite
+database/*.sqlite-wal
+database/*.sqlite-shm
+storage/qr-inventory/*
+public/uploads/*
+*.log
+*.bat

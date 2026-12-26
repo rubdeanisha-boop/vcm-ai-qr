@@ -1,0 +1,16 @@
+# Secrets & local env
+.env
+
+# Local SQLite database & runtime uploads
+database/*.sqlite
+database/*.sqlite-wal
+database/*.sqlite-shm
+storage/qr-inventory/*
+public/uploads/*
+!storage/qr-inventory/.gitkeep
+!public/uploads/.gitkeep
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.log
